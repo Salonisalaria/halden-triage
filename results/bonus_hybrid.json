@@ -1,0 +1,44 @@
+{
+  "heldout": [
+    {
+      "threshold": 0.5,
+      "share_sent_to_llm": 0.085,
+      "llm_calls_per_1000": 85,
+      "classical_acc_on_confident": 0.901,
+      "classical_acc_on_unsure": 0.487,
+      "share_of_all_classical_errors_in_unsure": 0.325
+    },
+    {
+      "threshold": 0.6,
+      "share_sent_to_llm": 0.146,
+      "llm_calls_per_1000": 146,
+      "classical_acc_on_confident": 0.924,
+      "classical_acc_on_unsure": 0.528,
+      "share_of_all_classical_errors_in_unsure": 0.513
+    },
+    {
+      "threshold": 0.7,
+      "share_sent_to_llm": 0.215,
+      "llm_calls_per_1000": 215,
+      "classical_acc_on_confident": 0.938,
+      "classical_acc_on_unsure": 0.604,
+      "share_of_all_classical_errors_in_unsure": 0.636
+    },
+    {
+      "threshold": 0.8,
+      "share_sent_to_llm": 0.29,
+      "llm_calls_per_1000": 290,
+      "classical_acc_on_confident": 0.955,
+      "classical_acc_on_unsure": 0.648,
+      "share_of_all_classical_errors_in_unsure": 0.763
+    },
+    {
+      "threshold": 0.9,
+      "share_sent_to_llm": 0.411,
+      "llm_calls_per_1000": 412,
+      "classical_acc_on_confident": 0.967,
+      "classical_acc_on_unsure": 0.721,
+      "share_of_all_classical_errors_in_unsure": 0.856
+    }
+  ]
+}

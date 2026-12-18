@@ -1,0 +1,61 @@
+{
+  "model": "b1_C_4",
+  "top3_confused_pairs": [
+    {
+      "pair": [
+        "Credit reporting",
+        "Debt collection"
+      ],
+      "total": 186,
+      "Credit reporting->Debt collection": 68,
+      "Debt collection->Credit reporting": 118
+    },
+    {
+      "pair": [
+        "Credit reporting",
+        "Cards"
+      ],
+      "total": 79,
+      "Credit reporting->Cards": 35,
+      "Cards->Credit reporting": 44
+    },
+    {
+      "pair": [
+        "Cards",
+        "Bank and transfers"
+      ],
+      "total": 61,
+      "Cards->Bank and transfers": 36,
+      "Bank and transfers->Cards": 25
+    }
+  ],
+  "test_complaints_sharing_opening_with_train": 940,
+  "stratified": {
+    "b1_C_4": {
+      "accuracy": 0.866,
+      "macro_f1": 0.7425,
+      "misroutes_per_1000": 134.0
+    },
+    "baseline": {
+      "accuracy": 0.8635,
+      "macro_f1": 0.7281,
+      "misroutes_per_1000": 136.5
+    }
+  },
+  "grouped": {
+    "b1_C_4": {
+      "accuracy": 0.8783,
+      "macro_f1": 0.7374,
+      "misroutes_per_1000": 121.7
+    },
+    "baseline": {
+      "accuracy": 0.8733,
+      "macro_f1": 0.7117,
+      "misroutes_per_1000": 126.7
+    }
+  },
+  "grouped_split_sizes": {
+    "train": 15613,
+    "test": 4387
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "model": "b1_C_4",
+  "heldout": {
+    "rows": 4000,
+    "date_range": [
+      "2023-09-01",
+      "2024-03-31"
+    ],
+    "desk_share": {
+      "Credit reporting": 0.6042,
+      "Debt collection": 0.1095,
+      "Cards": 0.09,
+      "Bank and transfers": 0.0988,
+      "Mortgage": 0.0332,
+      "Student loan": 0.0308,
+      "Vehicle loan": 0.0188,
+      "Other lending": 0.0148
+    },
+    "median_length_chars": 775.5,
+    "share_with_XXXX": 0.8558,
+    "accuracy": 0.866,
+    "macro_f1": 0.7425,
+    "misroutes_per_1000": 134.0,
+    "recall_by_desk": {
+      "Credit reporting": 0.945,
+      "Debt collection": 0.676,
+      "Cards": 0.747,
+      "Bank and transfers": 0.891,
+      "Mortgage": 0.797,
+      "Student loan": 0.854,
+      "Vehicle loan": 0.507,
+      "Other lending": 0.237
+    },
+    "predicted_share": {
+      "Credit reporting": 0.6302,
+      "Debt collection": 0.0985,
+      "Cards": 0.0898,
+      "Bank and transfers": 0.1058,
+      "Mortgage": 0.0305,
+      "Student loan": 0.0282,
+      "Vehicle loan": 0.0118,
+      "Other lending": 0.0052
+    }
+  },
+  "drift_window": {
+    "rows": 2000,
+    "date_range": [
+      "2025-11-01",
+      "2025-12-31"
+    ],
+    "desk_share": {
+      "Credit reporting": 0.5355,
+      "Debt collection": 0.135,
+      "Cards": 0.0965,
+      "Bank and transfers": 0.144,
+      "Mortgage": 0.027,
+      "Student loan": 0.0135,
+      "Vehicle loan": 0.0245,
+      "Other lending": 0.024
+    },
+    "median_length_chars": 965.0,
+    "share_with_XXXX": 0.819,
+    "accuracy": 0.822,
+    "macro_f1": 0.6976,
+    "misroutes_per_1000": 178.0,
+    "recall_by_desk": {
+      "Credit reporting": 0.954,
+      "Debt collection": 0.541,
+      "Cards": 0.674,
+      "Bank and transfers": 0.875,
+      "Mortgage": 0.815,
+      "Student loan": 0.593,
+      "Vehicle loan": 0.551,
+      "Other lending": 0.146
+    },
+    "predicted_share": {
+      "Credit reporting": 0.616,
+      "Debt collection": 0.0995,
+      "Cards": 0.0865,
+      "Bank and transfers": 0.145,
+      "Mortgage": 0.0245,
+      "Student loan": 0.0095,
+      "Vehicle loan": 0.0145,
+      "Other lending": 0.0045
+    }
+  }
+}

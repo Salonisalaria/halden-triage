@@ -1,0 +1,23 @@
+[
+  {
+    "router": "Classical TF-IDF + LR (b1_C_4)",
+    "eval set": "held-out split (4,000)",
+    "accuracy": 0.866,
+    "macro_f1": 0.7425,
+    "misroutes_per_1000": 134.0
+  },
+  {
+    "router": "Classical TF-IDF + LR (b1_C_4)",
+    "eval set": "eval-40",
+    "accuracy": 0.725,
+    "macro_f1": 0.7303,
+    "misroutes_per_1000": 275.0
+  },
+  {
+    "router": "Always 'Credit reporting'",
+    "eval set": "eval-40 (5 per desk)",
+    "accuracy": 0.125,
+    "macro_f1": 0.0278,
+    "misroutes_per_1000": 875.0
+  }
+]

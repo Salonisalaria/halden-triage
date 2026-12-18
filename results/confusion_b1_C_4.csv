@@ -1,0 +1,9 @@
+,Credit reporting,Debt collection,Cards,Bank and transfers,Mortgage,Student loan,Vehicle loan,Other lending
+true: Credit reporting,2284,68,35,10,9,6,5,0
+true: Debt collection,118,296,12,7,3,0,1,1
+true: Cards,44,9,269,36,0,1,1,0
+true: Bank and transfers,15,1,25,352,1,0,1,0
+true: Mortgage,16,2,3,4,106,0,0,2
+true: Student loan,9,3,1,3,0,105,0,2
+true: Vehicle loan,21,2,7,5,0,0,38,2
+true: Other lending,14,13,7,6,3,1,1,14

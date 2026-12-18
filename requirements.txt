@@ -1,0 +1,7 @@
+pandas>=2.0
+numpy
+scikit-learn==1.9.1
+mlflow>=2.10
+requests
+joblib
+tabulate

@@ -1,0 +1,68 @@
+{
+  "baseline": {
+    "change": "baseline",
+    "heldout": {
+      "accuracy": 0.8635,
+      "macro_f1": 0.7281,
+      "misroutes_per_1000": 136.5
+    },
+    "eval40": {
+      "accuracy": 0.65,
+      "macro_f1": 0.6402,
+      "misroutes_per_1000": 350.0
+    },
+    "train_seconds": 2.9
+  },
+  "b1_balanced_weights": {
+    "change": {
+      "class_weight": "balanced"
+    },
+    "heldout": {
+      "accuracy": 0.832,
+      "macro_f1": 0.7367,
+      "misroutes_per_1000": 168.0
+    },
+    "eval40": {
+      "accuracy": 0.75,
+      "macro_f1": 0.7472,
+      "misroutes_per_1000": 250.0
+    },
+    "train_seconds": 2.7
+  },
+  "b1_bigrams": {
+    "change": {
+      "ngram_range": [
+        1,
+        2
+      ]
+    },
+    "heldout": {
+      "accuracy": 0.8622,
+      "macro_f1": 0.6984,
+      "misroutes_per_1000": 137.8
+    },
+    "eval40": {
+      "accuracy": 0.625,
+      "macro_f1": 0.6012,
+      "misroutes_per_1000": 375.0
+    },
+    "train_seconds": 10.3
+  },
+  "b1_C_4": {
+    "change": {
+      "C": 4.0
+    },
+    "heldout": {
+      "accuracy": 0.866,
+      "macro_f1": 0.7425,
+      "misroutes_per_1000": 134.0
+    },
+    "eval40": {
+      "accuracy": 0.725,
+      "macro_f1": 0.7303,
+      "misroutes_per_1000": 275.0
+    },
+    "train_seconds": 3.3
+  },
+  "winner_by_heldout_macro_f1": "b1_C_4"
+}
