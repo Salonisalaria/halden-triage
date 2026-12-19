@@ -1,6 +1,7 @@
 """Shared paths, constants and helpers for the Halden Credit triage project."""
 from pathlib import Path
-import json
+import json, os
+os.environ.setdefault("MLFLOW_ALLOW_FILE_STORE", "true")  # newer MLflow refuses ./mlruns otherwise
 import numpy as np
 import pandas as pd
 from sklearn.metrics import accuracy_score, f1_score, confusion_matrix
