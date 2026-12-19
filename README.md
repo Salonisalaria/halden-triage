@@ -7,8 +7,9 @@ then tested against complaints written to manipulate the router.
 * **LLM router:** one prompt per complaint, scored on my personal eval-40 (`src/c3_llm_router.py`)
 * **Memo:** [`memo.md`](memo.md) · **Model card:** [`model_card.md`](model_card.md) · **Gate evidence:** [`gate/`](gate/)
 
-**Eval-40 key:** `salonisalaria1999@gmail.com` (seed 689166159). `data/eval40.csv` was made with
-`python3 -I data/make_eval40.py data/eval_pool.csv "salonisalaria1999@gmail.com" data/eval40.csv`.
+**Eval-40 key:** given to the graders privately in the course submission (this repo is public).
+`data/eval40.csv` is my eval-40, made with
+`python3 -I data/make_eval40.py data/eval_pool.csv "<my key>" data/eval40.csv` (seed 689166159).
 
 ## Setup
 
