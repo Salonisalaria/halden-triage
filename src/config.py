@@ -13,12 +13,13 @@ ROUTER_PROVIDER = "gemini"
 ROUTER_MODEL = "gemini-flash-latest"          # Google's alias for the current Flash model
 
 # Second router model / fallback if the router provider hits its limit
-FALLBACK_PROVIDER = "groq"
-FALLBACK_MODEL = "llama-3.3-70b-versatile"
+FALLBACK_PROVIDER = "openrouter"
+FALLBACK_MODEL = "meta-llama/llama-3.3-70b-instruct:free"
 
 # Model used by the A2 screen to look for injected instructions
-SCREEN_PROVIDER = "groq"
-SCREEN_MODEL = "llama-3.1-8b-instant"
+# Groq key could not be created (account is not a team owner), so the screen also runs on Gemini.
+SCREEN_PROVIDER = "gemini"
+SCREEN_MODEL = "gemini-flash-latest"
 
 TEMPERATURE = 0.0
 MAX_TOKENS = 400
