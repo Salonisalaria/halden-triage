@@ -1,0 +1,15 @@
+artifact_uri: file:///home/claude/halden-triage/mlruns/825076384134623283/6faae0357bd244899b13a6b9907133da/artifacts
+end_time: 1797703395583
+entry_point_name: ''
+experiment_id: '825076384134623283'
+lifecycle_stage: active
+run_id: 6faae0357bd244899b13a6b9907133da
+run_name: classical_b1_balanced_weights
+run_uuid: 6faae0357bd244899b13a6b9907133da
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797703395576
+status: 3
+tags: []
+user_id: root

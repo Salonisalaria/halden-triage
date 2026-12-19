@@ -1,0 +1,6 @@
+{
+  "accuracy": 0.9,
+  "macro_f1": 0.8995,
+  "misroutes_per_1000": 100.0,
+  "unparseable": 0
+}

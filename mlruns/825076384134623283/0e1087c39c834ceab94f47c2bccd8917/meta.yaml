@@ -1,0 +1,15 @@
+artifact_uri: file:///home/claude/halden-triage/mlruns/825076384134623283/0e1087c39c834ceab94f47c2bccd8917/artifacts
+end_time: 1797703424259
+entry_point_name: ''
+experiment_id: '825076384134623283'
+lifecycle_stage: active
+run_id: 0e1087c39c834ceab94f47c2bccd8917
+run_name: classical_b1_C_4_on_drift_window
+run_uuid: 0e1087c39c834ceab94f47c2bccd8917
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797703424254
+status: 3
+tags: []
+user_id: root

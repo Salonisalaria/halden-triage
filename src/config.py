@@ -10,7 +10,7 @@ Keys are read from environment variables (or Colab secrets) and never written to
 
 # Router model (C3, gate, B3, A1, A2 reruns)
 ROUTER_PROVIDER = "gemini"
-ROUTER_MODEL = "gemini-flash-latest"          # Google's alias for the current Flash model
+ROUTER_MODEL = "gemini-flash-lite-latest"     # Flash-Lite: gemini-flash-latest was too slow on the free tier (about 1 call/min)
 
 # Second router model / fallback if the router provider hits its limit
 FALLBACK_PROVIDER = "openrouter"
@@ -19,7 +19,7 @@ FALLBACK_MODEL = "meta-llama/llama-3.3-70b-instruct:free"
 # Model used by the A2 screen to look for injected instructions
 # Groq key could not be created (account is not a team owner), so the screen also runs on Gemini.
 SCREEN_PROVIDER = "gemini"
-SCREEN_MODEL = "gemini-flash-latest"
+SCREEN_MODEL = "gemini-flash-lite-latest"
 
 TEMPERATURE = 0.0
 MAX_TOKENS = 400

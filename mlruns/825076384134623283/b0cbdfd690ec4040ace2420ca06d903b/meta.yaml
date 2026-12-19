@@ -1,0 +1,15 @@
+artifact_uri: file:///home/claude/halden-triage/mlruns/825076384134623283/b0cbdfd690ec4040ace2420ca06d903b/artifacts
+end_time: 1797703426716
+entry_point_name: ''
+experiment_id: '825076384134623283'
+lifecycle_stage: active
+run_id: b0cbdfd690ec4040ace2420ca06d903b
+run_name: llm_router_v1_gemini
+run_uuid: b0cbdfd690ec4040ace2420ca06d903b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797703426707
+status: 3
+tags: []
+user_id: root

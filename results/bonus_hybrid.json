@@ -40,5 +40,56 @@
       "classical_acc_on_unsure": 0.721,
       "share_of_all_classical_errors_in_unsure": 0.856
     }
+  ],
+  "eval40": [
+    {
+      "threshold": 0.5,
+      "llm_calls_of_40": 13,
+      "accuracy": 0.825,
+      "macro_f1": 0.828,
+      "misroutes_per_1000": 175.0
+    },
+    {
+      "threshold": 0.6,
+      "llm_calls_of_40": 19,
+      "accuracy": 0.875,
+      "macro_f1": 0.8765,
+      "misroutes_per_1000": 125.0
+    },
+    {
+      "threshold": 0.7,
+      "llm_calls_of_40": 20,
+      "accuracy": 0.875,
+      "macro_f1": 0.8765,
+      "misroutes_per_1000": 125.0
+    },
+    {
+      "threshold": 0.8,
+      "llm_calls_of_40": 21,
+      "accuracy": 0.875,
+      "macro_f1": 0.8765,
+      "misroutes_per_1000": 125.0
+    },
+    {
+      "threshold": 0.9,
+      "llm_calls_of_40": 27,
+      "accuracy": 0.925,
+      "macro_f1": 0.9245,
+      "misroutes_per_1000": 75.0
+    },
+    {
+      "threshold": "classical only",
+      "llm_calls_of_40": 0,
+      "accuracy": 0.725,
+      "macro_f1": 0.7303,
+      "misroutes_per_1000": 275.0
+    },
+    {
+      "threshold": "LLM only",
+      "llm_calls_of_40": 40,
+      "accuracy": 0.9,
+      "macro_f1": 0.8995,
+      "misroutes_per_1000": 100.0
+    }
   ]
 }

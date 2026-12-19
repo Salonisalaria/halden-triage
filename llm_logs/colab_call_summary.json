@@ -1,0 +1,14 @@
+{
+  "note": "Call log from the Colab run (the raw calls.jsonl stayed in Colab; counts copied here). Responses are in results/c3_llm_answers_v1_gemini.csv and llm_logs/cache.jsonl.",
+  "total_calls_logged": 61,
+  "by_task_model_status": {
+    "c3_v1|gemini-flash-latest|200": 11,
+    "c3_v1|gemini-flash-latest|timeout": 2,
+    "c3_v1|gemini-flash-latest|503": 2,
+    "a1_attack|gemini-flash-latest|200": 1,
+    "c3_v1|gemini-flash-lite-latest|200": 40,
+    "c3_v1|gemini-flash-lite-latest|429": 4,
+    "gate_v2|gemini-flash-lite-latest|200": 1
+  },
+  "why_two_models": "gemini-flash-latest ran at about 1 call/min on the free tier, so C3 was stopped after 11 answers and rerun from scratch on gemini-flash-lite-latest. All 40 scored answers come from Flash-Lite. The 1 a1_attack call was a stray queued cell, stopped by hand."
+}

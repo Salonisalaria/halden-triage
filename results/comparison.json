@@ -14,6 +14,13 @@
     "misroutes_per_1000": 275.0
   },
   {
+    "router": "LLM (gemini-flash-lite-latest, prompt v1)",
+    "eval set": "eval-40",
+    "accuracy": 0.9,
+    "macro_f1": 0.8995,
+    "misroutes_per_1000": 100.0
+  },
+  {
     "router": "Always 'Credit reporting'",
     "eval set": "eval-40 (5 per desk)",
     "accuracy": 0.125,

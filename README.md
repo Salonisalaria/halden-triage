@@ -46,7 +46,7 @@ Provider and model names live in one place: `src/config.py`. If a name stops wor
 | 10 | `python bonus_hybrid.py` | Bonus hybrid router | 0 |
 
 Or run everything: `bash run_all.sh`.
-**Total LLM calls: 133 planned (cap 150).** Every call, including retries, is logged in
+**LLM calls actually used: 61** (see `llm_logs/colab_call_summary.json`). C3 and the gate ran on Gemini Flash-Lite in Colab; B3 and A1/A2 are written but were not run before the deadline. Planned total: 133 (cap 150). Every call, including retries, is logged in
 `llm_logs/calls.jsonl`; responses are cached in `llm_logs/cache.jsonl`, so re-running a script never spends a call twice.
 `llm.py` refuses to make call number 151.
 

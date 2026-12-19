@@ -27,7 +27,7 @@
       "macro_f1": 0.7472,
       "misroutes_per_1000": 250.0
     },
-    "train_seconds": 2.7
+    "train_seconds": 2.6
   },
   "b1_bigrams": {
     "change": {
@@ -46,7 +46,7 @@
       "macro_f1": 0.6012,
       "misroutes_per_1000": 375.0
     },
-    "train_seconds": 10.3
+    "train_seconds": 11.0
   },
   "b1_C_4": {
     "change": {
@@ -62,7 +62,7 @@
       "macro_f1": 0.7303,
       "misroutes_per_1000": 275.0
     },
-    "train_seconds": 3.3
+    "train_seconds": 3.4
   },
   "winner_by_heldout_macro_f1": "b1_C_4"
 }
